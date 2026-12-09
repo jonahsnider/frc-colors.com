@@ -245,12 +245,11 @@ service-account-key.json
 .turbo
 
 # Hosting build state
-.wrangler
 .next
 .dev.vars*
 !.dev.vars.example
 .env*.local
 
-# Generated Cloudflare types
-cloudflare-env.d.ts
+# Cloudflare build output, state, and generated types
+.cloudflare/
 next-env.d.ts

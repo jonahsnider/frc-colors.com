@@ -3,6 +3,7 @@
 		"allowImportingTsExtensions": true,
 		"target": "es2022",
 		"lib": ["dom", "dom.iterable", "esnext"],
+		"types": ["./.cloudflare/types/index.d.ts"],
 		"allowJs": true,
 		"skipLibCheck": true,
 		"strict": true,

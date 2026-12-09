@@ -93,4 +93,6 @@ The backend is built on Convex and uses Hono for the public HTTP API.
 
 Run `vp install` and `pnpm dev` for local development. The web app uses portless at `frc-colors.com.localhost`.
 
+Cloudflare Worker settings live in `cloudflare.config.ts` and are deployed with the [`cf` CLI](https://www.npmjs.com/package/cf).
+
 For production, set the Convex deploy key in the build environment, run `pnpm run build:production`, then run `pnpm run deploy:cloudflare`. The build gets both the Convex deployment and HTTP site URLs from Convex; the deploy command uploads the already built Worker.
