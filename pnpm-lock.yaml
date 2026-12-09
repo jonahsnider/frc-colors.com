@@ -202,13 +202,13 @@ importers:
         version: 0.1.0(@tanstack/react-query@5.108.6(@types/react@19.3.3)(react@19.3.1))(convex@1.51.1(react@19.3.1))
       '@convex-dev/workpool':
         specifier: 0.5.1
-        version: 0.5.1(@standard-schema/spec@1.1.0)(convex-helpers@0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.23)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7))(convex@1.51.1(react@19.3.1))(hono@4.13.23)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+        version: 0.5.1(@standard-schema/spec@1.1.0)(convex-helpers@0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.24)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7))(convex@1.51.1(react@19.3.1))(hono@4.13.24)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
       '@heroicons/react':
         specifier: 2.2.0
         version: 2.2.0(react@19.3.1)
       '@hono/zod-openapi':
         specifier: 1.6.4
-        version: 1.6.4(hono@4.13.23)(zod@4.6.7)
+        version: 1.6.4(hono@4.13.24)(zod@4.6.7)
       '@jonahsnider/util':
         specifier: 13.0.0
         version: 13.0.0
@@ -244,7 +244,7 @@ importers:
         version: 1.51.1(react@19.3.1)
       convex-helpers:
         specifier: 0.1.138
-        version: 0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.23)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+        version: 0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.24)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
       culori:
         specifier: 4.0.2
         version: 4.0.2
@@ -258,8 +258,8 @@ importers:
         specifier: 3.2.1
         version: 3.2.1
       hono:
-        specifier: 4.13.23
-        version: 4.13.23
+        specifier: 4.13.24
+        version: 4.13.24
       next-themes:
         specifier: 0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3045,8 +3045,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
+  hono@4.13.24:
+    resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
     engines: {node: '>=16.9.0'}
 
   is-binary-path@2.1.0:
@@ -4057,10 +4057,10 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261207.1': {}
 
-  '@convex-dev/batch-worker@0.3.6(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.23)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)':
+  '@convex-dev/batch-worker@0.3.6(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.24)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
       convex: 1.51.1(react@19.3.1)
-      convex-helpers: 0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.23)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+      convex-helpers: 0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.24)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
     transitivePeerDependencies:
       - '@standard-schema/spec'
       - hono
@@ -4074,11 +4074,11 @@ snapshots:
       '@tanstack/react-query': 5.108.6(@types/react@19.3.3)(react@19.3.1)
       convex: 1.51.1(react@19.3.1)
 
-  '@convex-dev/workpool@0.5.1(@standard-schema/spec@1.1.0)(convex-helpers@0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.23)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7))(convex@1.51.1(react@19.3.1))(hono@4.13.23)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)':
+  '@convex-dev/workpool@0.5.1(@standard-schema/spec@1.1.0)(convex-helpers@0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.24)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7))(convex@1.51.1(react@19.3.1))(hono@4.13.24)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
-      '@convex-dev/batch-worker': 0.3.6(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.23)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+      '@convex-dev/batch-worker': 0.3.6(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.24)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
       convex: 1.51.1(react@19.3.1)
-      convex-helpers: 0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.23)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+      convex-helpers: 0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.24)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
     transitivePeerDependencies:
       - '@standard-schema/spec'
       - hono
@@ -4211,17 +4211,17 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@hono/zod-openapi@1.6.4(hono@4.13.23)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.4(hono@4.13.24)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.6.7)
-      '@hono/zod-validator': 0.9.1(hono@4.13.23)(zod@4.6.7)
-      hono: 4.13.23
+      '@hono/zod-validator': 0.9.1(hono@4.13.24)(zod@4.6.7)
+      hono: 4.13.24
       openapi3-ts: 4.6.1
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.1(hono@4.13.23)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.1(hono@4.13.24)(zod@4.6.7)':
     dependencies:
-      hono: 4.13.23
+      hono: 4.13.24
       zod: 4.6.7
 
   '@img/colour@1.1.0': {}
@@ -6038,12 +6038,12 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  convex-helpers@0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.23)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7):
+  convex-helpers@0.1.138(@standard-schema/spec@1.1.0)(convex@1.51.1(react@19.3.1))(hono@4.13.24)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7):
     dependencies:
       convex: 1.51.1(react@19.3.1)
     optionalDependencies:
       '@standard-schema/spec': 1.1.0
-      hono: 4.13.23
+      hono: 4.13.24
       prettier: 3.9.9
       react: 19.3.1
       typescript: 7.0.2
@@ -6214,7 +6214,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.13.23: {}
+  hono@4.13.24: {}
 
   is-binary-path@2.1.0:
     dependencies:
