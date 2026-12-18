@@ -52,6 +52,11 @@ const app = new OpenAPIHono<AppEnv>({
 
 app.use('/v1/*', cors());
 
+function logTeamLookup(status: 200 | 404, entries: Entry[]) {
+	const teams = entries.map(({ teamNumber, colors }) => ({ team: teamNumber, missing: colors === null }));
+	console.log(JSON.stringify({ event: 'team_lookup', status, teams }));
+}
+
 const getTeam = createRoute({
 	method: 'get',
 	path: '/v1/team/{team}',
@@ -69,6 +74,7 @@ const getTeam = createRoute({
 app.openapi(getTeam, async (c) => {
 	const { team } = c.req.valid('param');
 	const colors = await c.env.runQuery(api.colors.getOne, { team });
+	if (c.req.method === 'GET') logTeamLookup(colors ? 200 : 404, [{ teamNumber: team, colors }]);
 	if (!colors) {
 		return c.json(
 			{ statusCode: 404, error: 'Not Found', code: 'E_TEAM_NOT_FOUND', message: `Team ${team} had no stored colors.` },
@@ -127,7 +133,8 @@ app.openapi(getMany, async (c) => {
 			cursor = page.cursor;
 		}
 	} else {
-		entries = await c.env.runQuery(api.colors.getMany, { teams });
+		entries = await c.env.runQuery(api.colors.getMany, { teams: [...new Set(teams)] });
+		if (c.req.method === 'GET') logTeamLookup(200, entries);
 	}
 	return c.json(toManyResponse(entries), 200);
 });
