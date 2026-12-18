@@ -199,10 +199,10 @@ importers:
     dependencies:
       '@convex-dev/react-query':
         specifier: 0.1.0
-        version: 0.1.0(@tanstack/react-query@5.108.7(@types/react@19.3.4)(react@19.3.1))(convex@1.51.2(react@19.3.1))
+        version: 0.1.0(@tanstack/react-query@5.108.7(@types/react@19.3.4)(react@19.3.1))(convex@1.52.0(react@19.3.1))
       '@convex-dev/workpool':
         specifier: 0.5.1
-        version: 0.5.1(@standard-schema/spec@1.1.0)(convex-helpers@0.1.140(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7))(convex@1.51.2(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+        version: 0.5.1(@standard-schema/spec@1.1.0)(convex-helpers@0.1.140(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7))(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
       '@heroicons/react':
         specifier: 2.2.0
         version: 2.2.0(react@19.3.1)
@@ -240,11 +240,11 @@ importers:
         specifier: 2.1.1
         version: 2.1.1
       convex:
-        specifier: 1.51.2
-        version: 1.51.2(react@19.3.1)
+        specifier: 1.52.0
+        version: 1.52.0(react@19.3.1)
       convex-helpers:
         specifier: 0.1.140
-        version: 0.1.140(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+        version: 0.1.140(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
       culori:
         specifier: 4.0.2
         version: 4.0.2
@@ -2896,8 +2896,8 @@ packages:
       zod:
         optional: true
 
-  convex@1.51.2:
-    resolution: {integrity: sha512-FHTW+yxQ8NLTMmEup04gx1tQ+RXizHGmXETTT4w5zSAbrYixBIb3mw7rEFokTQSE/xp9JJbzNjJaAisGC9oxNw==}
+  convex@1.52.0:
+    resolution: {integrity: sha512-2EXZvzLKsXIXqe9nA+1P51aDBw4E1pKIaR6MxrkwVQyqcXpei/6xY804Js60smYjX+bregNbL3LN64OQWyHuHw==}
     engines: {node: '>=22.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -4121,10 +4121,10 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261210.1': {}
 
-  '@convex-dev/batch-worker@0.3.6(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)':
+  '@convex-dev/batch-worker@0.3.6(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
-      convex: 1.51.2(react@19.3.1)
-      convex-helpers: 0.1.140(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+      convex: 1.52.0(react@19.3.1)
+      convex-helpers: 0.1.140(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
     transitivePeerDependencies:
       - '@standard-schema/spec'
       - hono
@@ -4133,16 +4133,16 @@ snapshots:
       - typescript
       - zod
 
-  '@convex-dev/react-query@0.1.0(@tanstack/react-query@5.108.7(@types/react@19.3.4)(react@19.3.1))(convex@1.51.2(react@19.3.1))':
+  '@convex-dev/react-query@0.1.0(@tanstack/react-query@5.108.7(@types/react@19.3.4)(react@19.3.1))(convex@1.52.0(react@19.3.1))':
     dependencies:
       '@tanstack/react-query': 5.108.7(@types/react@19.3.4)(react@19.3.1)
-      convex: 1.51.2(react@19.3.1)
+      convex: 1.52.0(react@19.3.1)
 
-  '@convex-dev/workpool@0.5.1(@standard-schema/spec@1.1.0)(convex-helpers@0.1.140(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7))(convex@1.51.2(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)':
+  '@convex-dev/workpool@0.5.1(@standard-schema/spec@1.1.0)(convex-helpers@0.1.140(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7))(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)':
     dependencies:
-      '@convex-dev/batch-worker': 0.3.6(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
-      convex: 1.51.2(react@19.3.1)
-      convex-helpers: 0.1.140(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+      '@convex-dev/batch-worker': 0.3.6(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
+      convex: 1.52.0(react@19.3.1)
+      convex-helpers: 0.1.140(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7)
     transitivePeerDependencies:
       - '@standard-schema/spec'
       - hono
@@ -6101,9 +6101,9 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  convex-helpers@0.1.140(@standard-schema/spec@1.1.0)(convex@1.51.2(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7):
+  convex-helpers@0.1.140(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.9)(react@19.3.1)(typescript@7.0.2)(zod@4.6.7):
     dependencies:
-      convex: 1.51.2(react@19.3.1)
+      convex: 1.52.0(react@19.3.1)
     optionalDependencies:
       '@standard-schema/spec': 1.1.0
       hono: 5.0.3
@@ -6112,7 +6112,7 @@ snapshots:
       typescript: 7.0.2
       zod: 4.6.7
 
-  convex@1.51.2(react@19.3.1):
+  convex@1.52.0(react@19.3.1):
     dependencies:
       esbuild: 0.27.0
       prettier: 3.9.9
