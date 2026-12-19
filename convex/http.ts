@@ -2,7 +2,7 @@ import { createRoute, OpenAPIHono, z } from '@hono/zod-openapi';
 import { HttpRouterWithHono } from 'convex-helpers/server/hono';
 import { cors } from 'hono/cors';
 import { api, internal } from './_generated/api';
-import type { ActionCtx } from './_generated/server';
+import { type ActionCtx, env } from './_generated/server';
 import { getTeamsForEvent } from './lib/tba';
 
 type AppEnv = { Bindings: { [K in keyof ActionCtx]: ActionCtx[K] }; Variables: Record<never, never> };
@@ -52,9 +52,27 @@ const app = new OpenAPIHono<AppEnv>({
 
 app.use('/v1/*', cors());
 
-function logTeamLookup(status: 200 | 404, entries: Entry[]) {
+async function dailyRequesterId(ctx: ActionCtx) {
+	const { ip } = await ctx.meta.getRequestMetadata();
+	if (!ip) return null;
+
+	const encoder = new TextEncoder();
+	const key = await crypto.subtle.importKey(
+		'raw',
+		encoder.encode(env.TEAM_LOOKUP_HMAC_KEY),
+		{ name: 'HMAC', hash: 'SHA-256' },
+		false,
+		['sign'],
+	);
+	const day = new Date().toISOString().slice(0, 10);
+	const signature = await crypto.subtle.sign('HMAC', key, encoder.encode(`${day}:${ip}`));
+	return btoa(String.fromCharCode(...new Uint8Array(signature)));
+}
+
+async function logTeamLookup(ctx: ActionCtx, status: 200 | 404, entries: Entry[]) {
+	const requester = await dailyRequesterId(ctx).catch(() => null);
 	const teams = entries.map(({ teamNumber, colors }) => ({ team: teamNumber, missing: colors === null }));
-	console.log(JSON.stringify({ event: 'team_lookup', status, teams }));
+	console.log(JSON.stringify({ event: 'team_lookup', status, requester, teams }));
 }
 
 const getTeam = createRoute({
@@ -74,7 +92,7 @@ const getTeam = createRoute({
 app.openapi(getTeam, async (c) => {
 	const { team } = c.req.valid('param');
 	const colors = await c.env.runQuery(api.colors.getOne, { team });
-	if (c.req.method === 'GET') logTeamLookup(colors ? 200 : 404, [{ teamNumber: team, colors }]);
+	if (c.req.method === 'GET') await logTeamLookup(c.env, colors ? 200 : 404, [{ teamNumber: team, colors }]);
 	if (!colors) {
 		return c.json(
 			{ statusCode: 404, error: 'Not Found', code: 'E_TEAM_NOT_FOUND', message: `Team ${team} had no stored colors.` },
@@ -134,7 +152,7 @@ app.openapi(getMany, async (c) => {
 		}
 	} else {
 		entries = await c.env.runQuery(api.colors.getMany, { teams: [...new Set(teams)] });
-		if (c.req.method === 'GET') logTeamLookup(200, entries);
+		if (c.req.method === 'GET') await logTeamLookup(c.env, 200, entries);
 	}
 	return c.json(toManyResponse(entries), 200);
 });

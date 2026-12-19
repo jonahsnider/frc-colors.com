@@ -34,6 +34,7 @@ type Env = {
   readonly FRC_EVENTS_API_KEY: string;
   readonly FRC_EVENTS_USERNAME: string;
   readonly TBA_API_KEY: string;
+  readonly TEAM_LOOKUP_HMAC_KEY: string;
 };
 
 /**

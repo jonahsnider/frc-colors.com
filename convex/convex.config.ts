@@ -8,6 +8,7 @@ const app = defineApp({
 		FRC_EVENTS_API_KEY: v.string(),
 		FRC_EVENTS_USERNAME: v.string(),
 		TBA_API_KEY: v.string(),
+		TEAM_LOOKUP_HMAC_KEY: v.string(),
 	},
 });
 app.use(workpool);
