@@ -207,8 +207,8 @@ importers:
         specifier: 2.2.0
         version: 2.2.0(react@19.3.1)
       '@hono/zod-openapi':
-        specifier: 1.6.4
-        version: 1.6.4(hono@5.0.3)(zod@4.6.7)
+        specifier: 1.6.5
+        version: 1.6.5(hono@5.0.3)(zod@4.6.7)
       '@jonahsnider/util':
         specifier: 13.0.0
         version: 13.0.0
@@ -690,15 +690,15 @@ packages:
     peerDependencies:
       react: '>= 16 || ^19.0.0-rc'
 
-  '@hono/zod-openapi@1.6.4':
-    resolution: {integrity: sha512-lovYu5WjAAKLZA+wuTfEqQUpdLJK5TSlBQoQmNscoUd+Z0W1jf9cBBtS839oA/KXhLrUKQ/DN+70U5t20slzmw==}
+  '@hono/zod-openapi@1.6.5':
+    resolution: {integrity: sha512-Yj8QSuo8YLVKPLg5gGvPXcLZPH9Sy26GAzbeYkaDJSt3TWGJ7kSpVwPXvU4tjDj/2ZjlejKdUUzJbGdiBxr48A==}
     engines: {node: '>=16.0.0'}
     peerDependencies:
       hono: '>=4.10.0'
       zod: ^4.0.0
 
-  '@hono/zod-validator@0.9.1':
-    resolution: {integrity: sha512-iiv6w0qrIc0arfvCtUqBWsvl4fXjzaTcQcCJTTtCnkawF9HHGE+KjEl0ox3gQJ6rKZEgE3mLExlQCF72M+mNuw==}
+  '@hono/zod-validator@0.9.2':
+    resolution: {integrity: sha512-ZQYspiuCcxcy3vPEIegrs+8NcSnDzdQYRzJmu/Y8rZJi0DFJX73IYCK8jXp+ulLRZ/R14LwElylyGURaQWGJaw==}
     peerDependencies:
       hono: '>=4.11.2'
       zod: ^3.25.0 || ^4.0.0
@@ -4193,15 +4193,15 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@hono/zod-openapi@1.6.4(hono@5.0.3)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.5(hono@5.0.3)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.6.7)
-      '@hono/zod-validator': 0.9.1(hono@5.0.3)(zod@4.6.7)
+      '@hono/zod-validator': 0.9.2(hono@5.0.3)(zod@4.6.7)
       hono: 5.0.3
       openapi3-ts: 4.6.1
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.1(hono@5.0.3)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.2(hono@5.0.3)(zod@4.6.7)':
     dependencies:
       hono: 5.0.3
       zod: 4.6.7
